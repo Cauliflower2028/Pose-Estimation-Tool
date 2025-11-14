@@ -1,0 +1,8 @@
+-MAKE SURE TO SETUP CONFIG PROPERLY FOR ALL PYTHON FILES
+1. Run infer.py to do pose estimation on a given player
+2. Run filter.py to get rid of pose estimation videos that dont have heatmaps
+3. Manually look through pose estimation results and delete bad ones
+4. Run novisattention.py to get raw data in csv
+    - visattention.py is to see the region visualizations for a single video to see if the regions are being drawn correctly
+5. Run average.py to get averaged out data for all videos in csv
+6. Run graph.py to graph the results

@@ -1,0 +1,6 @@
+Install mmpose from https://mmpose.readthedocs.io/en/latest/installation.html
+Install the following packages as well:
+numpy
+pandas
+matplotlib
+opencv-python
